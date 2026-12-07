@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/petasos instead.
 module github.com/xmidt-org/petasos
 
 go 1.27.3

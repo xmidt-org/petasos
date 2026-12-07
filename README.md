@@ -1,8 +1,11 @@
 # petasos
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/petasos](https://github.com/rdkcentral/petasos).
+> Please open issues and pull requests there.
 (pronounced "pet-uh-sos")
 
-[![Build Status](https://github.com/xmidt-org/petasos/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/petasos/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/petasos/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/petasos?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/petasos/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/petasos.svg)](https://github.com/xmidt-org/petasos/releases)
 
